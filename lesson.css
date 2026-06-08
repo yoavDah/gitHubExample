@@ -6,8 +6,9 @@ h1{
     -webkit-box-shadow: 5px 5px 15px 5px #000000; 
     box-shadow: 5px 5px 15px 5px #000000;
     text-shadow: 2px 2px 2px #CE5937;
+    cursor: pointer;
 }
 
 body{
-    background-color: rgb(249, 249, 243);
+    background-color: rgb(246, 246, 232);
 }
