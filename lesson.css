@@ -3,4 +3,11 @@ h1{
     text-align: center;
     font-family: 'Times New Roman', Times, serif;
     font-size: 72px;
+    -webkit-box-shadow: 5px 5px 15px 5px #000000; 
+    box-shadow: 5px 5px 15px 5px #000000;
+    text-shadow: 2px 2px 2px #CE5937;
+}
+
+body{
+    background-color: rgb(249, 249, 243);
 }
